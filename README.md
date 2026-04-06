@@ -58,7 +58,3 @@ Explique o Microsoft Intune como se eu estivesse começando na área de MDM.
 Liste exemplos de políticas de conformidade no Intune e seus impactos.
 Explique como o Intune se integra ao Azure AD (Entra ID).
 
-
-### 🔹 Prompt 1 — Visão Geral
-
-**Prompt utilizado:**
